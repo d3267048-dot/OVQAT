@@ -1,2 +1,4 @@
 User-agent: *
 Allow: /
+
+Sitemap: https://ovqat-uz.com/sitemap.xml
